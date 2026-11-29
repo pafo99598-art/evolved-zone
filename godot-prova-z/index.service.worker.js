@@ -21,10 +21,12 @@ const CACHEABLE_FILES = ["index.wasm","index.pck"];
 const FULL_CACHE = CACHED_FILES.concat(CACHEABLE_FILES);
 
 self.addEventListener('install', (event) => {
+	self.skipWaiting(); // G151: il worker nuovo entra subito
 	event.waitUntil(caches.open(CACHE_NAME).then((cache) => cache.addAll(CACHED_FILES)));
 });
 
 self.addEventListener('activate', (event) => {
+	self.clients.claim(); // G151
 	event.waitUntil(caches.keys().then(
 		function (keys) {
 			// Remove old caches.
@@ -104,6 +106,8 @@ self.addEventListener(
 			event.respondWith((async () => {
 				// Try to use cache first
 				const cache = await caches.open(CACHE_NAME);
+				// G151: prima la rete (versione nuova appena pubblicata), la memoria solo se manca internet
+				try { const fresh = await fetchAndCache(event, cache, isCacheable); if (fresh && fresh.ok) { return fresh; } } catch (err) { /* senza rete: memoria */ }
 				if (isNavigate) {
 					// Check if we have full cache during HTML page request.
 					/** @type {Response[]} */
