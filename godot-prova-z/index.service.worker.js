@@ -107,7 +107,7 @@ self.addEventListener(
 				// Try to use cache first
 				const cache = await caches.open(CACHE_NAME);
 				// G151: prima la rete (versione nuova appena pubblicata), la memoria solo se manca internet
-				try { const fresh = await fetchAndCache(event, cache, isCacheable); if (fresh && fresh.ok) { return fresh; } } catch (err) { /* senza rete: memoria */ }
+				try { const fresh = await self.fetch(event.request.url, { cache: 'no-cache', credentials: 'same-origin' }); if (fresh && fresh.ok) { if (isCacheable) { cache.put(event.request, fresh.clone()); } return fresh; } } catch (err) { /* senza rete: memoria */ }
 				if (isNavigate) {
 					// Check if we have full cache during HTML page request.
 					/** @type {Response[]} */
