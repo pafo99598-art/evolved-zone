@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1795898336|4147093';
+const CACHE_VERSION = '1796728250|8264421';
 /** @type {string} */
 const CACHE_PREFIX = 'EVOLVED ZONE-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
@@ -21,10 +21,12 @@ const CACHEABLE_FILES = ["index.wasm","index.pck"];
 const FULL_CACHE = CACHED_FILES.concat(CACHEABLE_FILES);
 
 self.addEventListener('install', (event) => {
+	self.skipWaiting(); // G151: il worker nuovo entra subito
 	event.waitUntil(caches.open(CACHE_NAME).then((cache) => cache.addAll(CACHED_FILES)));
 });
 
 self.addEventListener('activate', (event) => {
+	self.clients.claim(); // G151
 	event.waitUntil(caches.keys().then(
 		function (keys) {
 			// Remove old caches.
@@ -104,6 +106,8 @@ self.addEventListener(
 			event.respondWith((async () => {
 				// Try to use cache first
 				const cache = await caches.open(CACHE_NAME);
+				// G151: prima la rete (versione nuova appena pubblicata), la memoria solo se manca internet
+				try { const fresh = await self.fetch(event.request.url, { cache: 'no-cache', credentials: 'same-origin' }); if (fresh && fresh.ok) { if (isCacheable) { cache.put(event.request, fresh.clone()); } return fresh; } } catch (err) { /* senza rete: memoria */ }
 				if (isNavigate) {
 					// Check if we have full cache during HTML page request.
 					/** @type {Response[]} */

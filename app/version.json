@@ -1,6 +1,6 @@
 {
- "version": "0.99.38",
- "notes": "0.99.38: ombre dei palazzi più leggere, caricamento veloce con la fisica nuova, rocce fuori dai muri senza blocchi",
+ "version": "0.99.59",
+ "notes": "Missioni in partita (anche online), più fotogrammi sui PC lenti, grafica Minimo e Bilanciato più leggera",
  "motore": "godot",
  "files": [
   {
@@ -29,7 +29,7 @@
   },
   {
    "path": "index.html",
-   "sha256": "dfe050584539527311e5c1e14357e10166bd8a6a70a393a383737408377b6cb9"
+   "sha256": "30659f3cf9a0fd34138def67b6ba450bd61206c1a31ff90163c03c9a7e9e2271"
   },
   {
    "path": "index.icon.png",
@@ -45,7 +45,7 @@
   },
   {
    "path": "index.pck",
-   "sha256": "27bbfb4dae8bcd563e2c94aa1e7b1dacf4841bebead7305f44852f34171a5efa"
+   "sha256": "03b72d5a5e24907560c924e3fe4a26b8dd8d365998f4240742d9bcdef3dbddd7"
   },
   {
    "path": "index.png",
@@ -53,7 +53,7 @@
   },
   {
    "path": "index.service.worker.js",
-   "sha256": "e98bebf43f18bc8dbf2cc7c5f51d7fa3e298502816caa79b25eb8c1e64bed2e7"
+   "sha256": "eaa3e4e59d0eca044c3ee46f915387ee3aad9954f3e30a94bed3c700a7da493a"
   },
   {
    "path": "index.wasm",
