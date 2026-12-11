@@ -34,6 +34,7 @@ jobs:
         shell: bash
         run: echo "version=$(node -p "require('./app/version.json').version")" >> $GITHUB_OUTPUT
       - name: Pubblicazione
+        if: github.ref == 'refs/heads/main'
         uses: softprops/action-gh-release@v2
         with:
           tag_name: app-v${{ steps.v.outputs.version }}
@@ -47,4 +48,64 @@ jobs:
             Le app si aggiornano da sole: ogni nuova versione viene controllata, si usa al riavvio e, se qualcosa non parte, l'app torna da sola all'ultima versione che funzionava. I salvataggi restano.
           files: |
             app-src/dist/EvolvedZone-Setup.exe
-            app/EvolvedZone.apk
+
+  # G159 (Claude, 11/12/2026, Michele: «aggiorna anche l'app installabile, è ferma alla 0.79.0»): l'apk era ancora quello
+  # vecchio (dentro il gioco HTML 0.16.5) che legge in memoria i file interi: con il gioco Godot grande si chiudeva e tornava
+  # all'ultima versione che ci stava. Ora l'apk si costruisce QUI a ogni uscita, con dentro il gioco di app/ e la
+  # MainActivity nuova (file grandi a flusso). Firma: la chiave di Michele nei «secrets» del repository (mai nei file):
+  # ANDROID_KEYSTORE_B64 (il file .jks in base64), ANDROID_KEYSTORE_PASSWORD, ANDROID_KEY_ALIAS, ANDROID_KEY_PASSWORD.
+  # Senza la chiave si allega l'apk del repository come prima (un apk firmato con un'altra chiave non aggiornerebbe
+  # quello già installato).
+  android:
+    needs: build   # dopo l'exe: la «Release» la crea il primo lavoro, questo ci aggiunge l'apk
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.11.1'
+      - name: Gioco dentro l'app
+        working-directory: android-src
+        run: python3 prepara_gioco.py
+      - name: Chiave di firma
+        id: k
+        working-directory: android-src
+        env:
+          KS: ${{ secrets.ANDROID_KEYSTORE_B64 }}
+          KSP: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          KA: ${{ secrets.ANDROID_KEY_ALIAS }}
+          KP: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: |
+          if [ -z "$KS" ]; then echo "firmato=no" >> $GITHUB_OUTPUT; echo "::warning::Manca la chiave di firma (secret ANDROID_KEYSTORE_B64): l'apk si prova ma non si pubblica"; exit 0; fi
+          echo "$KS" | base64 -d > "$RUNNER_TEMP/ez.jks"
+          printf 'storeFile=%s\nstorePassword=%s\nkeyAlias=%s\nkeyPassword=%s\n' "$RUNNER_TEMP/ez.jks" "$KSP" "$KA" "$KP" > keystore.properties
+          echo "firmato=si" >> $GITHUB_OUTPUT
+      - name: Costruzione apk
+        working-directory: android-src
+        run: |
+          gradle --no-daemon assembleRelease
+          mkdir -p ../dist && cp app/build/outputs/apk/release/app-release.apk ../dist/EvolvedZone.apk
+          rm -f keystore.properties
+          ls -la ../dist
+      - name: Apk per la prova (scaricabile dalla pagina del lavoro)
+        uses: actions/upload-artifact@v4
+        with:
+          name: EvolvedZone-apk
+          path: dist/EvolvedZone.apk
+          retention-days: 7
+      - name: Versione
+        id: v
+        run: echo "version=$(node -p "require('./app/version.json').version")" >> $GITHUB_OUTPUT
+      - name: Senza chiave si allega l'apk di prima
+        if: steps.k.outputs.firmato != 'si'
+        run: cp app/EvolvedZone.apk dist/EvolvedZone.apk
+      - name: Pubblicazione
+        if: github.ref == 'refs/heads/main'
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: app-v${{ steps.v.outputs.version }}
+          files: dist/EvolvedZone.apk
