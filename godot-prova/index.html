@@ -46,10 +46,18 @@ body{color:white;background:#1d4d52;overflow:hidden;touch-action:none}
 (function(){try{if(!window.uzApp||!WebAssembly.instantiateStreaming)return;var o=WebAssembly.instantiateStreaming.bind(WebAssembly);
 WebAssembly.instantiateStreaming=function(r,imp){return Promise.resolve(r).then(function(res){var c=res.clone();
 return o(Promise.resolve(res),imp).catch(function(){return c.arrayBuffer().then(function(b){return WebAssembly.instantiate(b,imp)})})})}}catch(e){}})();
+/* G158 (11/12, Michele: 8 fps su un portatile da gioco): 1) il gioco chiede la scheda video «potente» (powerPreference
+   high-performance: sui PC con due schede la usano Mac, Linux e alcuni browser; Chrome su Windows decide con le
+   impostazioni grafiche di Windows, i passi li dice il gioco); 2) misura la frequenza dello schermo (60, 144 Hz…) in
+   window.ezHz: sugli schermi veloci il gioco segue lo schermo invece di saltare fotogrammi a 60 (scatti). */
+(function(){try{var gc=HTMLCanvasElement.prototype.getContext;HTMLCanvasElement.prototype.getContext=function(t,a){
+if(t==='webgl2'||t==='webgl'){a=Object.assign({},a||{});if(!a.powerPreference||a.powerPreference==='default')a.powerPreference='high-performance';}
+return gc.call(this,t,a)};}catch(e){}
+try{var raf=window.requestAnimationFrame.bind(window),d=[],tp=0,k=0;function f(){var t=performance.now();if(tp&&t-tp>2&&t-tp<50)d.push(t-tp);tp=t;if(d.length<60&&++k<600)raf(f);else if(d.length>=20){d.sort(function(x,y){return x-y});window.ezHz=Math.round(1000/d[d.length>>1]);}}raf(f);}catch(e){}})();
 </script>
 <script src="index.js"></script>
 <script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":false,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":34025920,"index.wasm":23841417},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4,"serviceWorker":"index.service.worker.js"};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":false,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":34039600,"index.wasm":23841417},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4,"serviceWorker":"index.service.worker.js"};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 // G96 (Claude A, 16/11/2026, Michele: «il gioco su pc non si carica quando la pagina non è aperta»): con la scheda
