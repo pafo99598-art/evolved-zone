@@ -1,6 +1,6 @@
 {
- "version": "0.99.62",
- "notes": "Bot più bravi: restano bloccati meno spesso, entrano nei palazzi dalla porta e salgono le rampe davanti alle porte; prendono le armi al piano terra 40 volte su 40.",
+ "version": "0.99.69",
+ "notes": "0.99.69: a terra e rianimazione online, animali e capanne online, fortino e lupi online, classifica ed esultanze online, mosse per rompere i vetri, bot migliori ai piani alti, Z più nitida",
  "motore": "godot",
  "files": [
   {
@@ -29,7 +29,7 @@
   },
   {
    "path": "index.html",
-   "sha256": "1208e11a174e49e06dbeb03bd145d4236ff26c33679572f2c1fa4c1f7924d8d0"
+   "sha256": "61d197cbc9262f4a7097fb3696f88587a30ccc13ff5dfd77b5bd735ece19b5e3"
   },
   {
    "path": "index.icon.png",
@@ -37,7 +37,7 @@
   },
   {
    "path": "index.js",
-   "sha256": "33c94cb3175f3333b82e2a3be5e8e86f77986f0aa2042b1631f6367a4e5bb6ba"
+   "sha256": "d729da0b45e041b6eb846b9623ecd21b4a69a857ad8d9d0e89edab907e8a8af0"
   },
   {
    "path": "index.manifest.json",
@@ -45,7 +45,7 @@
   },
   {
    "path": "index.pck",
-   "sha256": "33edc244be307898cf27a66575f129cf923adf5cbfe04b2c4764475d7d8bc645"
+   "sha256": "58a2e18dff2ba30d4f4a67080f2a64385efc964a791a469a730cffd217607c3e"
   },
   {
    "path": "index.png",
@@ -53,11 +53,11 @@
   },
   {
    "path": "index.service.worker.js",
-   "sha256": "ab17c7d65ff06376461e49ef73fd0f21806ac0aff61e07b2c06cbb227786523c"
+   "sha256": "7387556e052bd65317d9b4e9443af0ada64236c7dfcbabeb3cd27270d082553b"
   },
   {
    "path": "index.wasm",
-   "sha256": "fc74679e3b97f76878947fcd4fbe1268cbfa6188182a2e33bbc3f5dc9bfa57d0"
+   "sha256": "d9fb7c2f3dcf90a9b98c2e5118dcc21830ce3c7adab0c41cd1888930170838b1"
   },
   {
    "path": "index.offline.html",
