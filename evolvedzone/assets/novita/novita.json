@@ -2,9 +2,711 @@
  "_come": "Sezione NOVITÀ del sito. Una voce per versione, la più nuova in CIMA. stato: ufficiale (giocabile da tutti) o prova (in arrivo). media: foto/video/3d con file in assets/novita/<versione>/ (3d = nome di un .glb in assets/3d/). Le note sono le stesse del tasto NOVITÀ del gioco (data/novita.json).",
  "versioni": [
   {
+   "v": "0.99.77",
+   "data": "13/12/2026",
+   "stato": "prova",
+   "titolo": "Meteo, falò e colori veri",
+   "note": [
+    "Colori più veri: muri, tetti e strade non sono più scuri e arancioni. Piazza Ficino a Figline ha le tinte delle foto vere ed è d'asfalto come oggi; le facciate in ombra sono chiare come nella realtà.",
+    "Prati verde oliva come in Valdarno, non più verde acceso.",
+    "Meteo a caso in ogni partita: sereno, pioggia, nebbia fitta (si vede fino a 120 m, anche per i nemici) o temporale con lampi lontani. Con la pioggia i passi dei nemici si sentono meno lontano.",
+    "Falò: fabbricalo con 3 legna + 2 pietra e accendilo dallo zaino. Dura 3 minuti, fa luce intorno e cuoce la carne che ci getti dentro.",
+    "I nemici usano fumogeni quando sono feriti e scappano, e petardi contro chi si nasconde dietro un riparo.",
+    "Menu più curati: i pannelli entrano con un'animazione, impostazioni, online e pausa hanno gli stessi colori della lobby e un solo carattere in tutto il gioco.",
+    "Di notte con la tempesta la luce non diventa più nera."
+   ],
+   "media": [
+    {
+     "tipo": "foto",
+     "src": "assets/novita/0.99.77/piazza.webp",
+     "testo": "Piazza Ficino a Figline con i colori veri"
+    },
+    {
+     "tipo": "foto",
+     "src": "assets/novita/0.99.77/falo.webp",
+     "testo": "Il falò acceso di notte"
+    }
+   ]
+  },
+  {
+   "v": "0.99.76",
+   "data": "13/12/2026",
+   "stato": "prova",
+   "titolo": "Online si rompe tutto",
+   "note": [
+    "Online ora si rompe davvero tutto: muri, case, alberi e oggetti delle isole si rompono a colpi e si vedono rotti da tutti i giocatori della partita.",
+    "Online anche le chiazze di fango sono le stesse per tutti, e vedi le schegge dove arrivano i colpi degli altri.",
+    "I nemici in moto seguono le strade invece di tagliare dritto per i campi."
+   ],
+   "media": []
+  },
+  {
+   "v": "0.99.75",
+   "data": "13/12/2026",
+   "stato": "prova",
+   "titolo": "Mani tonde e relitto in fiamme",
+   "note": [
+    "Mani e guanti in prima persona più tondi e morbidi, con le punte delle dita arrotondate; l'avambraccio non è più fatto di scatole.",
+    "Casse e bottino a terra con gli spigoli smussati che prendono la luce: meno squadrati da vicino.",
+    "Il relitto del caccia abbattuto ora è annerito dal fuoco, con le braci che pulsano, pezzi di lamiera e un'ala spezzata intorno e la scia di terra bruciata."
+   ],
+   "media": []
+  },
+  {
+   "v": "0.99.74",
+   "data": "13/12/2026",
+   "stato": "prova",
+   "titolo": "Finestre accese di notte",
+   "note": [
+    "Più fluido sui computer meno potenti: i nemici lontani si disegnano in un colpo solo invece che a pezzi, e i palazzi lontani pure. A Figline circa un disegno su cinque in meno, il gioco sembra identico.",
+    "Di notte metà delle finestre ha la luce accesa: le stanze illuminate si vedono da fuori.",
+    "Le lucciole non volano più sulle piazze e sui marciapiedi lastricati: solo sull'erba e nel verde."
+   ],
+   "media": [
+    {
+     "tipo": "foto",
+     "src": "assets/novita/0.99.74/notte.webp",
+     "testo": "Di notte le finestre accese si vedono da lontano"
+    }
+   ]
+  },
+  {
+   "v": "0.99.73",
+   "data": "12/12/2026",
+   "stato": "prova",
+   "titolo": "Notte vera e torcia",
+   "note": [
+    "Notte vera: una partita su 4 comincia di sera e arriva alla notte piena, con la luna, le stelle e la via lattea. Si vede ancora tutto, ma più buio.",
+    "Torcia a mano: fabbricala con 1 legno + 1 tessuto e accendila con L (sul telefono TORCIA). Fa luce davanti a te, ma accesa i nemici ti vedono da lontano.",
+    "Di notte i nemici vedono meno lontano, e accovacciato ti vedono meno. A notte piena escono i lupi, le volpi girano di più, e tra l'erba ci sono lucciole, grilli e occhi nel buio."
+   ],
+   "media": []
+  },
+  {
+   "v": "0.99.72",
+   "data": "12/12/2026",
+   "stato": "prova",
+   "titolo": "Palazzi lontani leggeri",
+   "note": [
+    "Palazzi lontani semplificati: oltre una certa distanza (Minimo 150 m, Alto 300 m) sono blocchi con la stessa forma e gli stessi colori; vicino identici. Gioco più leggero sulle schede video integrate.",
+    "Grafica Minimo: le stanze delle case si vedono da fuori fino a 95 m (prima 150).",
+    "Tutto automatico: quanto semplificare lo decide il livello di grafica, non devi cambiare niente."
+   ],
+   "media": []
+  },
+  {
+   "v": "0.99.71",
+   "data": "11/12/2026",
+   "stato": "prova",
+   "titolo": "Grafica Alta più leggera",
+   "note": [
+    "Grafica Alta più leggera sul PC: disegna a risoluzione piena (100%) invece del 125%.",
+    "Ombre più leggere: sassi, casse, mezzi e personaggi lontani non fanno più ombra (vicino tutto come prima). Circa un quarto di disegni in meno.",
+    "Palazzi lontani più leggeri: balconi, cornicioni, fasce e scale a pioli si disegnano solo vicino (90% dei triangoli dei muri in meno da lontano)."
+   ],
+   "media": []
+  },
+  {
+   "v": "0.99.70",
+   "data": "11/12/2026",
+   "stato": "prova",
+   "titolo": "Fluido sugli schermi veloci",
+   "note": [
+    "Sugli schermi veloci (144 Hz) il gioco nel browser segue lo schermo: niente più fotogrammi saltati a 60, movimento più fluido.",
+    "Se il gioco va sotto i 20 fps, ti dice perché e cosa fare (grafica troppo alta, browser senza scheda video o con quella integrata).",
+    "Qualità automatica più rapida sui PC lenti: sotto i 20 fps scende di due livelli in una volta.",
+    "Con F3 si vedono anche la grafica, la risoluzione del 3D e la scheda video che disegna."
+   ],
+   "media": []
+  },
+  {
+   "v": "0.99.69",
+   "data": "11/12/2026",
+   "stato": "ufficiale",
+   "titolo": "Squadra, animali e mezzi online",
+   "note": [
+    "Online in squadra: chi finisce la vita resta a terra e un compagno (giocatore o bot amico) può rianimarlo, come in Duo/Trio/Squadra con i bot.",
+    "Online ci sono anche gli animali dell'isola e dell'isolotto: gli stessi per tutti, si cacciano insieme e la carne arriva a tutti.",
+    "Online ci sono anche capanne, trattori, escavatori e auto abbandonate, negli stessi posti per tutti: le tavole delle capanne si rompono per tutti.",
+    "Bot: salgono meglio le scale dei palazzi e non lasciano più perdere le armi del primo piano a metà strada (32 armi prese su 36, prima 27).",
+    "EVOLVEDZONEZ: terreno, muri e tetti con le texture a piena risoluzione come la versione completa, e armi più nitide in prima persona."
+   ],
+   "media": []
+  },
+  {
+   "v": "0.99.68",
+   "data": "11/12/2026",
+   "stato": "ufficiale",
+   "titolo": "Fortino e lupi online",
+   "note": [
+    "Online: il fortino (tasto K) ora lo vedono anche gli altri giocatori, nello stesso posto, e una tavola rotta si rompe per tutti.",
+    "Online: durante l'eclissi arrivano i lupi anche nelle partite con gli amici; li vedete tutti negli stessi posti e potete abbatterli insieme.",
+    "Online: nella classifica di fine partita chi sta ancora giocando appare «in gioco» (prima risultava 1°), le posizioni arrivano subito e la tabella si aggiorna da sola; chi vince fa le sue esultanze e le vedono anche gli altri.",
+    "Vetri: correndo o camminando contro una finestra, o tirando un pugno davanti a un vetro, il personaggio sceglie da solo una mossa diversa ogni volta (spallata, calcio, calcio volante, gomitata, pugno) e la rompe."
+   ],
+   "media": []
+  },
+  {
+   "v": "0.99.67",
+   "data": "11/12/2026",
+   "stato": "ufficiale",
+   "titolo": "Spallate ai vetri",
+   "note": [
+    "Finestre: correndo contro una finestra le dai una spallata e il vetro si rompe (come nei veri battle royale); poi con F la scavalchi ed entri. Camminando piano il vetro non si rompe.",
+    "Telefono: «Personalizza tasti» ora funziona anche dalla lobby (Impostazioni), senza dover entrare in partita: sposti e ridimensioni i tasti e premi Fatto.",
+    "Online: anche nelle partite con gli amici può arrivare il tornado neon, con le stesse isole volanti e lo stesso bottino per tutti.",
+    "EVOLVEDZONEZ: il motore del gioco è stato ricompilato su misura e pesa 2,4 MB in meno: la versione leggera si scarica e si avvia più in fretta."
+   ],
+   "media": []
+  },
+  {
+   "v": "0.99.66",
+   "data": "11/12/2026",
+   "stato": "ufficiale",
+   "titolo": "Velo della tempesta",
+   "note": [
+    "Tempesta: il velo viola della zona torna un po' più forte (come ha chiesto Michele), sempre a strisce e con il centro dello schermo pulito."
+   ],
+   "media": []
+  },
+  {
+   "v": "0.99.65",
+   "data": "10/12/2026",
+   "stato": "ufficiale",
+   "titolo": "Tempesta più bella",
+   "note": [
+    "Tempesta: il muro viola della zona ora è un velo a strisce leggere e non colora più di rosa tutto quello che c'è dietro, nemmeno a fine partita.",
+    "Tempesta: gli alberi bruciati perdono le foglie a chiazze con un filo di brace e restano i rami spogli; anche boschi, cespugli ed erba bruciano.",
+    "Tempesta: le crepe rosse del terreno bruciato si spengono in lontananza, così l'orizzonte non diventa più tutto rosso."
+   ],
+   "media": []
+  },
+  {
+   "v": "0.99.64",
+   "data": "10/12/2026",
+   "stato": "ufficiale",
+   "titolo": "Telefono più comodo",
+   "note": [
+    "Telefono: la bussola ora sta nello spazio libero in alto e non finisce più sotto le pillole di cibo e fiato.",
+    "Telefono: il riquadro delle missioni si sposta dove non copre i tasti e si nasconde quando apri lo zaino, la mappa o la pausa.",
+    "Telefono: la scheda della guida sta in alto e non copre più armi e tasti; in lobby la scritta BETA è più grande e nel capanno si legge di nuovo ZAINO."
+   ],
+   "media": []
+  },
+  {
+   "v": "0.99.63",
+   "data": "10/12/2026",
+   "stato": "ufficiale",
+   "titolo": "Muri rotti più belli",
+   "note": [
+    "Muri dei palazzi rotti più belli: zoccolo, cornici e cornicione restano sulla parte intera e si interrompono solo dove c'è il buco.",
+    "Prima, al primo colpo, le decorazioni sparivano da tutto il muro.",
+    "Palazzi in pendio: sotto il buco resta lo zoccolo di pietra del basamento."
+   ],
+   "media": []
+  },
+  {
+   "v": "0.99.62",
+   "data": "09/12/2026",
+   "stato": "ufficiale",
+   "titolo": "Bot sulle rampe",
+   "note": [
+    "I bot salgono meglio le rampe davanti alle porte dei palazzi rialzati.",
+    "Armi al piano terra dei palazzi: i bot le prendono sempre (40 su 40 nella prova).",
+    "Pulizia dei limiti noti: tre problemi vecchi verificati già risolti."
+   ],
+   "media": []
+  },
+  {
+   "v": "0.99.61",
+   "data": "09/12/2026",
+   "stato": "ufficiale",
+   "titolo": "Bot dentro i palazzi",
+   "note": [
+    "I bot entrano nei palazzi molto più spesso: davanti alla porta entrano dritti invece di girare avanti e indietro.",
+    "Figline: niente più porte aperte contro le mura della città.",
+    "Armi al primo piano: i bot le vanno a prendere 8 volte su 10 (prima 6 su 10)."
+   ],
+   "media": []
+  },
+  {
+   "v": "0.99.60",
+   "data": "08/12/2026",
+   "stato": "ufficiale",
+   "titolo": "Bot che non si bloccano",
+   "note": [
+    "I bot restano bloccati meno spesso accanto ai palazzi: se non trovano la strada, prima escono nello spazio libero.",
+    "I bot non provano più a salire sulle scarpate troppo ripide (Burchio).",
+    "Corretto un errore raro degli animali in fuga."
+   ],
+   "media": []
+  },
+  {
+   "v": "0.99.59",
+   "data": "08/12/2026",
+   "stato": "ufficiale",
+   "titolo": "Missioni più giuste",
+   "note": [
+    "Missioni più giuste: 10, 20 o 30 punti (una vittoria ne vale 40).",
+    "Online tutta la squadra ha le stesse missioni e le eliminazioni contano anche per chi entra come amico."
+   ],
+   "media": []
+  },
+  {
+   "v": "0.99.58",
+   "data": "08/12/2026",
+   "stato": "ufficiale",
+   "titolo": "Missioni in partita",
+   "note": [
+    "In partita 3 missioni a caso: arriva tra i primi 10, elimina nemici, apri casse, vai in un posto vero, guida la moto, trova un'arma epica.",
+    "Le missioni fatte danno punti per il livello del profilo.",
+    "Grafica Minimo e Bilanciato: gli oggetti piccoli lontani non si disegnano, più fotogrammi. I nemici si vedono come prima."
+   ],
+   "media": []
+  },
+  {
+   "v": "0.99.57",
+   "data": "07/12/2026",
+   "stato": "ufficiale",
+   "titolo": "Niente crolli di fps",
+   "note": [
+    "Quando il computer non ce la fa, il gioco rallenta un po' invece di crollare a pochi fotogrammi.",
+    "I bot lontanissimi, che non vedi, pensano un po' più di rado: meno calcoli, più fotogrammi.",
+    "Sul PC di prova: da 8 a circa 30 fotogrammi al secondo."
+   ],
+   "media": []
+  },
+  {
+   "v": "0.99.56",
+   "data": "07/12/2026",
+   "stato": "ufficiale",
+   "titolo": "Bot più leggeri",
+   "note": [
+    "Su computer lenti i bot costano meno calcoli: più fotogrammi quando il gioco fa fatica.",
+    "Le impostazioni del gioco si leggono più in fretta: un po' meno lavoro a ogni fotogramma.",
+    "Velocità, danni e comportamento dei bot sono come prima."
+   ],
+   "media": []
+  },
+  {
+   "v": "0.99.55",
+   "data": "07/12/2026",
+   "stato": "ufficiale",
+   "titolo": "Tornado neon",
+   "note": [
+    "Il tornado è un vortice morbido viola con le spirali neon: niente più tubi a facce.",
+    "Dentro girano foglie, rametti e polvere invece dei massi grigi, e alla base si alza un anello di polvere.",
+    "Il tornado si riconosce bene anche da lontano; tiro, danni e isole volanti sono come prima."
+   ],
+   "media": []
+  },
+  {
+   "v": "0.99.54",
+   "data": "07/12/2026",
+   "stato": "ufficiale",
+   "titolo": "Locali veri al posto giusto",
+   "note": [
+    "I locali sono quelli veri, nel palazzo giusto: negozi, bar, ristoranti, banche, farmacie e uffici di OpenStreetMap (a Figline anche Conad, Intesa Sanpaolo, Pretty Bar; a Leccio i negozi del The Mall). I palazzi senza attività sono case.",
+    "Nuovi interni: negozi di abbigliamento, parrucchieri e negozi di ogni tipo.",
+    "Le insegne coi nomi veri arrivano nel prossimo aggiornamento."
+   ],
+   "media": []
+  },
+  {
+   "v": "0.99.53",
+   "data": "05/12/2026",
+   "stato": "ufficiale",
+   "titolo": "Ombre sotto gli alberi",
+   "note": [
+    "Sotto ogni albero ora c'è un'ombra morbida dove tocca terra: gli alberi non sembrano più appoggiati sul prato.",
+    "Quando abbatti un albero, sparisce anche la sua ombra.",
+    "La base dei muri è un po' più scura verso terra, come nella realtà."
+   ],
+   "media": []
+  },
+  {
+   "v": "0.99.52",
+   "data": "05/12/2026",
+   "stato": "ufficiale",
+   "titolo": "Gioco nella tua lingua",
+   "note": [
+    "La prima volta il gioco parte nella lingua del tuo dispositivo (o di CrazyGames), se è una delle sei; la lingua che scegli tu resta sempre.",
+    "Lobby più pulita: sistemato un errore nascosto mentre il paese si disegna.",
+    "Controllati tutti i pezzi del gioco: nessuno dà più errori quando si carica."
+   ],
+   "media": []
+  },
+  {
+   "v": "0.99.51",
+   "data": "05/12/2026",
+   "stato": "ufficiale",
+   "titolo": "Sole dalle finestre",
+   "note": [
+    "Dentro le case le finestre sono chiare: vedi il cielo dal vetro, con il telaio e la croce.",
+    "Il sole entra dalle finestre e disegna una macchia di luce sul pavimento, che si sposta e si allunga verso sera.",
+    "Dalle finestre all'ombra entra un chiarore più tenue. Bottino, mobili e muri restano come prima."
+   ],
+   "media": []
+  },
+  {
+   "v": "0.99.50",
+   "data": "04/12/2026",
+   "stato": "ufficiale",
+   "titolo": "Chiese, scuole e teatro",
+   "note": [
+    "Nuovi interni: uffici, scuole, officine, magazzini, palestre, chiese e il teatro, ognuno con i suoi mobili.",
+    "Gli edifici veri hanno l'arredo giusto: le chiese con l'altare e i banchi, le scuole con i banchi e la lavagna.",
+    "Officine e palestre hanno l'insegna sopra la porta. Il bottino resta negli stessi posti."
+   ],
+   "media": []
+  },
+  {
+   "v": "0.99.49",
+   "data": "03/12/2026",
+   "stato": "ufficiale",
+   "titolo": "Mare pulito dall'alto",
+   "note": [
+    "Mare visto dall'elicottero pulito: niente più righe scure che sfarfallano.",
+    "Sparita la macchia azzurra a gradini che compariva sul mare lontano.",
+    "Il velo della tempesta non si vede più come una lastra viola quando sei in volo."
+   ],
+   "media": []
+  },
+  {
+   "v": "0.99.48",
+   "data": "03/12/2026",
+   "stato": "ufficiale",
+   "titolo": "Bar, pizzerie e negozi",
+   "note": [
+    "Nei paesi ci sono i locali: bar, pizzerie, alimentari, farmacie e banche, arredati dentro e con l'insegna sopra la porta (anche Coop, Conad e A&O veri). Il bottino resta negli stessi posti.",
+    "Ogni locale ha la sua insegna sopra la porta, così lo riconosci già dalla strada.",
+    "I mobili dei locali sono solidi: non ci passi attraverso."
+   ],
+   "media": []
+  },
+  {
+   "v": "0.99.47",
+   "data": "03/12/2026",
+   "stato": "ufficiale",
+   "titolo": "Case arredate",
+   "note": [
+    "Case arredate a tema: soggiorno, cucina, camera, bagno e studio, con mobili nuovi (divano, libreria, TV, cucina con i fornelli, vasca, doccia, lavabo, lavatrice, armadio). Il bottino resta negli stessi posti.",
+    "In grafica Bilanciata le ombre arrivano a 60 m: più fps sui portatili."
+   ],
+   "media": []
+  },
+  {
+   "v": "0.99.46",
+   "data": "03/12/2026",
+   "stato": "ufficiale",
+   "titolo": "Partenza più leggera",
+   "note": [
+    "Dentro le case niente più chiazze di sole seghettate; a Figline tornano 208 pareti che da dentro erano invisibili (si vedeva il muro del palazzo accanto).",
+    "I computer che non usano la scheda video partono subito con la grafica leggera e il gioco spiega come attivare l'accelerazione grafica."
+   ],
+   "media": []
+  },
+  {
+   "v": "0.99.45",
+   "data": "03/12/2026",
+   "stato": "ufficiale",
+   "titolo": "Interni rifatti",
+   "note": [
+    "Interni dei palazzi rifatti: muri color intonaco, pavimenti in cotto, parquet, graniglia a scacchi o pietra, battiscopa. Ogni palazzo ha il suo stile."
+   ],
+   "media": []
+  },
+  {
+   "v": "0.99.44",
+   "data": "29/11/2026",
+   "stato": "ufficiale",
+   "titolo": "Paracadute alare",
+   "note": [
+    "Lancio molto più evidente: linee di velocità in caduta, inquadratura che si allarga, tuffo a braccia aperte, strattone quando si apre il paracadute.",
+    "Nuovo paracadute alare a strisce con i cavi, che gira e si inclina con te in curva.",
+    "Corretto un errore delle versioni di prova precedenti che poteva bloccare il gioco iniziando una nuova partita."
+   ],
+   "media": []
+  },
+  {
+   "v": "0.99.43",
+   "data": "29/11/2026",
+   "stato": "ufficiale",
+   "titolo": "Tuffo dall'alto",
+   "note": [
+    "La pagina di prova prende sempre la versione nuova appena pubblicata (prima il browser poteva farti giocare la vecchia).",
+    "Al lancio lo sguardo scende verso il basso: vedi il tuffo da sopra, come nei battle royale."
+   ],
+   "media": []
+  },
+  {
+   "v": "0.99.41",
+   "data": "29/11/2026",
+   "stato": "ufficiale",
+   "titolo": "Caccia agli scatti",
+   "note": [
+    "Registratore degli scatti: i blocchi lunghi vengono annotati per trovarli e toglierli sul tuo PC."
+   ],
+   "media": []
+  },
+  {
+   "v": "0.99.40",
+   "data": "29/11/2026",
+   "stato": "ufficiale",
+   "titolo": "Lancio da battle royale",
+   "note": [
+    "Lancio dall'elicottero come in un vero battle royale: niente più blocco di un secondo, esci dal portellone e ti tuffi, telecamera che scivola dietro di te, suoni del salto, del rotore che si allontana, del vento e del paracadute.",
+    "Schianti dei caccia e case che bruciano con fiamme, fumo e lampi morbidi (niente più coni e blocchi che coprono lo schermo).",
+    "Il fulmine non ti colpisce più se sei sotto un tetto; avvisi uguali uniti in uno solo; «Senza limite» degli FPS spegne anche il vsync nell'app."
+   ],
+   "media": []
+  },
+  {
+   "v": "0.99.39",
+   "data": "29/11/2026",
+   "stato": "ufficiale",
+   "titolo": "Caricamento senza blocchi",
+   "note": [
+    "Caricamento senza blocchi: l'isola si costruisce a fette, la pagina non si ferma più per secondi (Figline: blocco più lungo da 1,3 a 0,4 s).",
+    "La scheda video prepara i materiali a gruppi e la partita parte quando è tutto pronto: volo d'ingresso più fluido.",
+    "Caccia e polvere degli schianti preparati prima: meno scatti quando cadono gli aerei vicino a te."
+   ],
+   "media": []
+  },
+  {
+   "v": "0.99.38",
+   "data": "28/11/2026",
+   "stato": "ufficiale",
+   "titolo": "Più fps nelle città",
+   "note": [
+    "Più fps nelle città vere: le ombre dei palazzi le fa un solido semplice (stessa ombra, un quarto di triangoli in meno su Figline).",
+    "Caricamento di nuovo veloce con la fisica nuova (Burchio da 12 a 1 secondo per lampioni, panchine e alberi).",
+    "Le rocce tolte dai muri spariscono anche dalla lista delle risorse (niente più blocchi)."
+   ],
+   "media": []
+  },
+  {
+   "v": "0.99.37",
+   "data": "28/11/2026",
+   "stato": "ufficiale",
+   "titolo": "Fisica nuova",
+   "note": [
+    "Fisica nuova (Jolt): urti, cadute e veicoli più stabili e precisi.",
+    "Puoi uscire dalle finestre come nell'HTML: salta o scavalca il davanzale, il vetro si rompe.",
+    "La ricarica si vede anche in terza persona, per ogni arma.",
+    "Luce più vera, presa dalle foto del Valdarno: nebbia chiara la mattina, cielo azzurro a mezzogiorno, tramonto arancio e ora blu; meno sfarfallio della grafica che si adatta da sola."
+   ],
+   "media": []
+  },
+  {
+   "v": "0.99.36",
+   "data": "28/11/2026",
+   "stato": "ufficiale",
+   "titolo": "Ricariche fluide",
+   "note": [
+    "Lobby: i piedi del personaggio non sprofondano più nel terreno, anche correndo, in agguato e saltando gli ostacoli.",
+    "Ricariche più fluide e diverse anche in prima persona: caricatore e leva per fucili e mitra, cartucce una alla volta per il pompa, caricatore e carrello per la pistola.",
+    "EVOLVEDZONEZ: anche qui la spinta del salto, l'atterraggio e i gesti (raccogliere, aprire le porte); elicottero, nave e caccia più leggeri."
+   ],
+   "media": []
+  },
+  {
+   "v": "0.99.35",
+   "data": "28/11/2026",
+   "stato": "ufficiale",
+   "titolo": "Animazioni migliori",
+   "note": [
+    "Animazioni migliori: camminando di lato le gambe vanno verso dove vai e il busto resta verso la mira; all'indietro il passo va davvero all'indietro.",
+    "Salti più veri (spinta delle gambe e atterraggio che piega le ginocchia), ricarica diversa per pistola, fucili e fucile a pompa, e ci si china a raccogliere e si mette la mano sulla porta.",
+    "I passi dei nemici si sentono fino a 15 metri: li senti arrivare."
+   ],
+   "media": []
+  },
+  {
+   "v": "0.99.34",
+   "data": "27/11/2026",
+   "stato": "ufficiale",
+   "titolo": "Mappa dal satellite",
+   "note": [
+    "Elicottero e lancio in terza persona di base: la prima persona solo se l'hai scelta tu (Impostazioni → Visuale di partenza) o se l'ultima partita l'hai giocata in prima.",
+    "Dall'elicottero si vede tutta l'isola, nitida; mare senza righe, puntini e quadrettoni, onde che si rompono sulle spiagge, isole lontane complete.",
+    "Mappa e minimappa come una foto dal satellite, con la cornice nuova e la N del nord.",
+    "Visore della prima persona più pulito: riquadro sottile, scheda in due righe con la barra della vita.",
+    "Mani del tuo personaggio anche sull'elicottero; niente rocce dentro muri, case, lampioni o auto.",
+    "Vento più basso e solo dove serve (costa, tempesta, tornado), niente vento in lobby; 4 musiche nuove della lobby e suoni della natura (foglie, cicale, rane, picchio)."
+   ],
+   "media": []
+  },
+  {
+   "v": "0.99.33",
+   "data": "27/11/2026",
+   "stato": "ufficiale",
+   "titolo": "Boss più fluido",
+   "note": [
+    "Guardiano boss: danni −15 %, movimenti più fluidi, zolle di terra agli spuntoni, suoni suoi (ruggito, rocce, terra che si spacca) e online tutti vedono le sue mosse.",
+    "Cespugli più belli (foglie vere che fremono), non nascono più dentro auto, panchine o moto; si rompono come gli altri oggetti.",
+    "Porte con la cornice che sporge dal muro, cornicione e soglia; niente più tremolio ai bordi.",
+    "«Ricarica» in basso al centro in una pastiglia discreta; la scheda dei veicoli non va più sotto la chat; moto rinominate (Enduro 250, Moto stradale 650, Scooter 125).",
+    "Corpi a terra: piedi, mani e testa non entrano più nel terreno."
+   ],
+   "media": []
+  },
+  {
+   "v": "0.99.32",
+   "data": "27/11/2026",
+   "stato": "ufficiale",
+   "titolo": "Il Guardiano è un boss",
+   "note": [
+    "IL GUARDIANO È UN BOSS: niente fucile, pugni e 6 mosse speciali con avviso a terra (schianto, masso lanciato, spuntoni di terra incantata, terra spaccata, pioggia di massi, carica). Sotto metà vita va in furia. Barra della vita in alto.",
+    "Armi a terra più belle: niente disco, ma bagliore del colore della rarità, fascio di luce dalle Rare in su e stelline.",
+    "Raccolta come nell'HTML: E prende l'oggetto che guardi col mirino (anche se ce n'è uno più vicino).",
+    "Passandoci sopra raccogli da solo munizioni, cure, cibo e materiali, e le armi uguali a una tua (che sale di rarità); quello che lasci tu aspetta 3 secondi.",
+    "Armi a terra con stelline e brillantini del colore della rarità (arcobaleno per le Ultra).",
+    "Se resti incastrato dentro un muro per più di 1,5 secondi vieni spostato nel punto libero più vicino.",
+    "Al massimo 2 bot a mani nude addosso allo stesso giocatore: gli altri girano intorno e aspettano.",
+    "EVOLVEDZONEZ più bella: piazze col lastricato vero, finestre con cornice e persiane, scritte dei negozi e ombrelloni (solo 2 % di triangoli in più)."
+   ],
+   "media": []
+  },
+  {
+   "v": "0.99.31",
+   "data": "27/11/2026",
+   "stato": "ufficiale",
+   "titolo": "Gioca con tutti",
+   "note": [
+    "Partita pubblica: nel menu online premi «GIOCA CON TUTTI» ed entri con chi preme nello stesso minuto; dopo 60 secondi si parte e i posti vuoti li prendono i bot.",
+    "Lobby: gli alberi vicino ai paesi non entrano più dentro i palazzi.",
+    "Ombre più pulite: tolto il vecchio cerchio scuro sotto al personaggio in lobby (c'è l'ombra vera) e ombre meno a quadretti in partita."
+   ],
+   "media": []
+  },
+  {
+   "v": "0.99.30",
+   "data": "27/11/2026",
+   "stato": "ufficiale",
+   "titolo": "Colpi che si sentono",
+   "note": [
+    "Colpi che si sentono: schegge sui muri, scintille sul metallo, schegge di legno, zolle di terra, spruzzi nell'acqua e uno sbuffo sui corpi.",
+    "Sparando la visuale dà un piccolo colpo (senza spostare la mira); atterrando da un salto alto la visuale si abbassa e si alza la polvere.",
+    "I pugni che vanno a segno fermano il gioco per un attimo, come prima nell'HTML (solo nelle partite da solo)."
+   ],
+   "media": []
+  },
+  {
+   "v": "0.99.29",
+   "data": "26/11/2026",
+   "stato": "ufficiale",
+   "titolo": "Livelli del bottino",
+   "note": [
+    "Ogni partita ha un livello di bottino a caso: da Scarso a Surplus (fino a 5 volte più casse e armi) e una qualità da Bassa ad Altissima (armi più rare e più forzieri).",
+    "All'inizio della partita un messaggio ti dice i due livelli che sono usciti.",
+    "I personaggi reagiscono ai colpi (busto e testa), fanno la capriola atterrando da un salto alto e cadono a terra con un'animazione vera quando vengono eliminati.",
+    "Prima persona: ricarica con le due mani (cambi il caricatore), l'arma nuova sale dal basso quando la cambi e correndo l'arma si abbassa.",
+    "Lobby: il personaggio ogni tanto balla o si siede su un masso.",
+    "Lobby: il ponte sul fiume è più largo con le spallette basse, la moto non le attraversa più; gli ostacoli del parkour non compaiono più dal nulla."
+   ],
+   "media": []
+  },
+  {
+   "v": "0.99.28",
+   "data": "26/11/2026",
+   "stato": "ufficiale",
+   "titolo": "Animazioni vere",
+   "note": [
+    "I personaggi si muovono con animazioni vere: camminata, corsa, scatto, accovacciato, salto, nuoto e ricarica dei bot.",
+    "La velocità del passo segue quella vera: i piedi non scivolano più sul terreno.",
+    "Nella scena di vittoria c'è una nuova esultanza: il ballo."
+   ],
+   "media": []
+  },
+  {
+   "v": "0.99.27",
+   "data": "26/11/2026",
+   "stato": "ufficiale",
+   "titolo": "Riparazione in 2 secondi",
+   "note": [
+    "Riparare una porta ora richiede 2 secondi, come nei battle royale: tieni premuto E (sul telefono resta vicino) e senti le martellate.",
+    "La riparazione si vede con una barra e si interrompe se ti allontani, spari o lasci il tasto.",
+    "Niente più massi sulle piazze lastricate e sui marciapiedi."
+   ],
+   "media": []
+  },
+  {
+   "v": "0.99.26",
+   "data": "26/11/2026",
+   "stato": "ufficiale",
+   "titolo": "Porte che si riparano",
+   "note": [
+    "Le porte rotte si riparano: premi E (USA) accanto al vano e spendi 2 di legno, la porta torna nuova.",
+    "Sul telefono, accanto a una porta rotta, il tasto diventa RIPARA PORTA.",
+    "Online la porta riparata torna al suo posto per tutti i giocatori."
+   ],
+   "media": []
+  },
+  {
+   "v": "0.99.25",
+   "data": "26/11/2026",
+   "stato": "ufficiale",
+   "titolo": "Porte, balconi e tetti",
+   "note": [
+    "Porte nuove: 6 modelli diversi sulle case; si rompono a colpi e correndo le sfondi (fa rumore, i bot ti sentono).",
+    "Balconi su tanti palazzi (3 tipi) e scale per salire sui tetti: scala di ferro fuori o botola dall'ultimo piano, tasto F.",
+    "Anche i muri tra le stanze si rompono: apri un passaggio sparando o con le esplosioni."
+   ],
+   "media": []
+  },
+  {
+   "v": "0.99.24",
+   "data": "25/11/2026",
+   "stato": "ufficiale",
+   "titolo": "Stanze e vetri che si rompono",
+   "note": [
+    "Nei palazzi i piani di sopra sono divisi in stanze con il vano della porta: i bot sanno passare da una stanza all'altra.",
+    "Le finestre si rompono: spara al vetro e va in pezzi, con le schegge e il rumore; dal buco vedi e spari dentro e fuori.",
+    "Nella scena di vittoria vedi la classifica e i punti della partita; le moto non compaiono più sulle piazze lastricate."
+   ],
+   "media": []
+  },
+  {
+   "v": "0.99.23",
+   "data": "25/11/2026",
+   "stato": "ufficiale",
+   "titolo": "Spari con l'eco",
+   "note": [
+    "Spari veri: da lontano arrivano ovattati, con l'eco della valle e in ritardo come nella realtà; da vicino hanno l'eco della stanza, delle case o della campagna, e i proiettili che ti passano vicino schioccano.",
+    "Dentro casa il vento e il bosco si sentono attutiti e la pioggia batte sul tetto; passi diversi su acqua, sassi delle rive, strade e tetti del treno; si sentono il fiume, il treno e il motore della moto.",
+    "Sistemati i suoni che mancavano: la moto che esplode, la scivolata, il tuffo, il vetro del fortino e l'albero che cade."
+   ],
+   "media": []
+  },
+  {
+   "v": "0.99.22",
+   "data": "25/11/2026",
+   "stato": "ufficiale",
+   "titolo": "Animali da cavalcare",
+   "note": [
+    "Puoi addomesticare gli animali: dai una razione al capriolo o al cinghiale, carne cruda alla volpe (due al coccodrillo) e ti seguiranno. La volpe non si cavalca, ma quando combatti morde i nemici con la Furia.",
+    "Con F sali in sella al capriolo, al cinghiale o al coccodrillo e con H usi la sua abilità: Calcio, Incornata o Super morso. Sul telefono: giallo per salire e scendere (anche dalla moto), rosso per l'abilità.",
+    "Più fluido: la risoluzione si adatta da sola al dispositivo quando il gioco rallenta, la strada della lobby non si blocca più e niente scatto alla prima esplosione o al primo fuoco."
+   ],
+   "media": []
+  },
+  {
+   "v": "0.99.21",
+   "data": "24/11/2026",
+   "stato": "ufficiale",
+   "titolo": "Più fluido",
+   "note": [
+    "Più fluido quando il gioco rallenta: bot e animali lontani o fermi costano meno calcoli.",
+    "Niente più piccolo blocco la prima volta che compaiono animali, lupi o carne.",
+    "La carne cruda ora dà anche un po' di salute (+4), la cotta resta la migliore."
+   ],
+   "media": []
+  },
+  {
    "v": "0.99.20",
    "data": "22/11/2026",
-   "stato": "prova",
+   "stato": "ufficiale",
    "titolo": "Scena di vittoria",
    "note": [
     "Quando vinci c'è la scena di vittoria: il tuo personaggio cammina per l'isola che hai vinto, corre, scavalca e festeggia, con la visuale che puoi girare come in lobby.",
@@ -16,7 +718,7 @@
   {
    "v": "0.99.19",
    "data": "22/11/2026",
-   "stato": "prova",
+   "stato": "ufficiale",
    "titolo": "Il treno di Burchio",
    "note": [
     "A Burchio passa il treno: esce dalla galleria e attraversa l'isola. È solido: se ti prende davanti ti spinge via e perdi 25 di vita.",
@@ -29,7 +731,7 @@
   {
    "v": "0.99.18",
    "data": "22/11/2026",
-   "stato": "prova",
+   "stato": "ufficiale",
    "titolo": "Muri che si bucano",
    "note": [
     "I muri di cemento dei palazzi alti ora si bucano: dopo un po' di colpi il proiettile passa e colpisce chi c'è dietro, e il buco si vede da tutte e due le parti.",
@@ -41,7 +743,7 @@
   {
    "v": "0.99.17",
    "data": "22/11/2026",
-   "stato": "prova",
+   "stato": "ufficiale",
    "titolo": "Percorsi e classifica",
    "note": [
     "Sulla mappa grande puoi disegnare un percorso trascinando il dito o il mouse: resta 60 secondi e in squadra online lo vedono anche i compagni.",
@@ -53,7 +755,7 @@
   {
    "v": "0.99.16",
    "data": "22/11/2026",
-   "stato": "prova",
+   "stato": "ufficiale",
    "titolo": "Torri da sfondare",
    "note": [
     "Le torri e gli edifici piccoli o stretti tra altri palazzi ora si possono rompere: si apre un buco nel muro e si entra.",
@@ -65,7 +767,7 @@
   {
    "v": "0.99.15",
    "data": "22/11/2026",
-   "stato": "prova",
+   "stato": "ufficiale",
    "titolo": "Distruzione anche online",
    "note": [
     "Online: quando qualcuno rompe un pezzo di muro, il buco si vede uguale anche sui dispositivi degli amici.",
@@ -77,7 +779,7 @@
   {
    "v": "0.99.14",
    "data": "22/11/2026",
-   "stato": "prova",
+   "stato": "ufficiale",
    "titolo": "Piazza Ficino con i bar",
    "note": [
     "Piazza Marsilio Ficino come quella vera: niente mercato e niente cartello grande in mezzo, lastre grandi di pietra grigia, portici solo sul lato dove ci sono davvero.",
