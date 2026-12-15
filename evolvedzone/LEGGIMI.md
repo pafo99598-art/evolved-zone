@@ -1,8 +1,18 @@
-# Sito Evolved Zone (Claude B, 10/11/2026) · versione 30
+# Sito Evolved Zone (Claude B, 10/11/2026) · versione 31
 
 Cartella pronta da pubblicare così com'è in `/evolvedzone/` (nessun altro file del sito/gioco viene toccato).
 
 
+
+
+## v31 · 15/12 · sito per chi arriva dal QR (Michele 15/12: «1 va bene 2 togli 3 accetto 5 accetto 6 accetto 7 togli quel pezzo 8 accetto»)
+- Pulsanti giusti per il dispositivo: dal telefono il primo è «GIOCA SUL TELEFONO» (EVOLVEDZONEZ, /gioca-z/), poi «VERSIONE COMPLETA» e «PC»; dal PC resta «GIOCA ORA» (/gioca/), poi PC e TELEFONO.
+- Tolto il riquadro «CrazyGames · Link in arrivo» (e CrazyGames dalla domanda «Dove si gioca?").
+- Barra scura sottile in alto quando scorri: QR, «?» e audio non stanno più sopra il testo; «?» accanto al QR.
+- Riquadro «cosa c'è di nuovo» sotto i pulsanti: dati in `assets/novita/novita.json`, voce `in_evidenza` (etichetta, titolo, 3 punti, foto). Si cambia solo il file.
+- Solo sul telefono: «METTILO SULLA SCHERMATA HOME» con le istruzioni per Android e iPhone (quella del telefono in cima) e il tasto che apre il gioco.
+- CHI SIAMO senza «di ###»; IN ARRIVO dice «AGGIORNAMENTI CONTINUI».
+- La sorgente sul PC (`SORGENTE/index.src.html`) era ferma alla v26: ora contiene anche LE ISOLE della v30 ed è di nuovo quella da modificare.
 
 ## v30 · 25/11 · LE ISOLE nella sezione IL GIOCO
 - Sotto il testo di IL GIOCO: striscia «LE ISOLE» con 5 carte (foto webp già esistenti in assets/3d/). Al tocco si apre l'isola in 3D che gira (trascina per girarla, frecce ‹ › e tasti ← → per cambiare isola, Esc / tasto indietro per chiudere).

@@ -1,5 +1,15 @@
 {
- "_come": "Sezione NOVITÀ del sito. Una voce per versione, la più nuova in CIMA. stato: ufficiale (giocabile da tutti) o prova (in arrivo). media: foto/video/3d con file in assets/novita/<versione>/ (3d = nome di un .glb in assets/3d/). Le note sono le stesse del tasto NOVITÀ del gioco (data/novita.json).",
+ "_come": "Sezione NOVITÀ del sito. Una voce per versione, la più nuova in CIMA. stato: ufficiale (giocabile da tutti) o prova (in arrivo). media: foto/video/3d con file in assets/novita/<versione>/ (3d = nome di un .glb in assets/3d/). Le note sono le stesse del tasto NOVITÀ del gioco (data/novita.json). in_evidenza: il riquadro sotto i pulsanti in cima al sito (etichetta, titolo, 3 punti, foto).",
+ "in_evidenza": {
+  "etichetta": "IN ARRIVO · 0.99.77",
+  "titolo": "Meteo, falò e notte vera",
+  "punti": [
+   "Meteo a caso in ogni partita: sereno, pioggia, nebbia fitta o temporale.",
+   "Falò: lo fabbrichi, fa luce e cuoce la carne.",
+   "Notte vera con la luna, la torcia e le finestre accese."
+  ],
+  "foto": "assets/novita/0.99.77/falo.webp"
+ },
  "versioni": [
   {
    "v": "0.99.77",
