@@ -1,6 +1,6 @@
 {
- "version": "0.99.69",
- "notes": "0.99.69: a terra e rianimazione online, animali e capanne online, fortino e lupi online, classifica ed esultanze online, mosse per rompere i vetri, bot migliori ai piani alti, Z più nitida",
+ "version": "0.99.82",
+ "notes": "0.99.82: sfondo di Natale nel negozio (3 dindi, fino al 5 gennaio), erba viva col vento, colori più veri, meteo, falò, notte vera con la torcia, online dove si rompe tutto, caricamenti più veloci",
  "motore": "godot",
  "files": [
   {
@@ -29,7 +29,7 @@
   },
   {
    "path": "index.html",
-   "sha256": "61d197cbc9262f4a7097fb3696f88587a30ccc13ff5dfd77b5bd735ece19b5e3"
+   "sha256": "5ce0b3daae5977d712591ea9f77103546624ef2df942510cc88bfce92e579289"
   },
   {
    "path": "index.icon.png",
@@ -45,7 +45,7 @@
   },
   {
    "path": "index.pck",
-   "sha256": "58a2e18dff2ba30d4f4a67080f2a64385efc964a791a469a730cffd217607c3e"
+   "sha256": "af569609797cac43e88baf151b4c6efabf77bcbe15089bfc0ec011a297e24b86"
   },
   {
    "path": "index.png",
@@ -53,7 +53,7 @@
   },
   {
    "path": "index.service.worker.js",
-   "sha256": "7387556e052bd65317d9b4e9443af0ada64236c7dfcbabeb3cd27270d082553b"
+   "sha256": "76110857172b68753a05fa3e98c82b17ef0ccd2b3ab00b17e6706e5631681f0a"
   },
   {
    "path": "index.wasm",
