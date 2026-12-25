@@ -57,7 +57,7 @@ try{var raf=window.requestAnimationFrame.bind(window),d=[],tp=0,k=0;function f()
 </script>
 <script src="index.js"></script>
 <script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":false,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":34187232,"index.wasm":23841417},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4,"serviceWorker":"index.service.worker.js"};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":false,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":34200620,"index.wasm":23841417},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4,"serviceWorker":"index.service.worker.js"};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 // G96 (Claude A, 16/11/2026, Michele: «il gioco su pc non si carica quando la pagina non è aperta»): con la scheda
@@ -116,6 +116,8 @@ const engine = new Engine(GODOT_CONFIG);
 		document.getElementById('ezRotateTxt').textContent = ({it: 'Gira il telefono in orizzontale', en: 'Turn your phone sideways', es: 'Gira el teléfono en horizontal', pt: 'Vire o telefone na horizontal', fr: 'Tourne ton téléphone à l\'horizontale', de: 'Dreh dein Handy quer'})[l] || 'Gira il telefono in orizzontale';
 	} catch (e) {}
 	if (!coarse) return;
+	// G165a (B, 25/12): su CrazyGames lo schermo intero lo dà il portale (vietato chiederlo noi)
+	if (window.CrazyGames || /crazygames/.test(location.hostname)) return;
 	function full() {
 		try {
 			const d = document.documentElement;
