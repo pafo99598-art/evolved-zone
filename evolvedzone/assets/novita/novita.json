@@ -1,20 +1,91 @@
 {
  "_come": "Sezione NOVITÀ del sito. Una voce per versione, la più nuova in CIMA. stato: ufficiale (giocabile da tutti) o prova (in arrivo). media: foto/video/3d con file in assets/novita/<versione>/ (3d = nome di un .glb in assets/3d/). Le note sono le stesse del tasto NOVITÀ del gioco (data/novita.json). in_evidenza: il riquadro sotto i pulsanti in cima al sito (etichetta, titolo, 3 punti, foto).",
  "in_evidenza": {
-  "etichetta": "IN ARRIVO · 0.99.77",
-  "titolo": "Meteo, falò e notte vera",
+  "etichetta": "NOVITÀ · 0.99.82",
+  "titolo": "Natale in Valdarno",
   "punti": [
-   "Meteo a caso in ogni partita: sereno, pioggia, nebbia fitta o temporale.",
-   "Falò: lo fabbrichi, fa luce e cuoce la carne.",
-   "Notte vera con la luna, la torcia e le finestre accese."
+   "Lobby di Natale: neve, lucine e Babbo Natale con la slitta. 3 dindi, dal 20 dicembre al 5 gennaio.",
+   "Erba viva che si piega sotto i piedi, con raffiche di vento a caso.",
+   "Meteo a caso, falò e notte vera con la torcia."
   ],
-  "foto": "assets/novita/0.99.77/falo.webp"
+  "foto": "assets/novita/0.99.81/piazza.webp"
  },
  "versioni": [
   {
+   "v": "0.99.82",
+   "data": "25/12/2026",
+   "stato": "ufficiale",
+   "titolo": "Caricamento più veloce",
+   "note": [
+    "Le partite si caricano molto più in fretta sulle isole con tanto prato: l'erba nasce intorno a te mentre ti muovi, e il prato è fitto come prima.",
+    "Corretto un errore dell'erba quando un animale abbattuto spariva.",
+    "Meno cose da disegnare lontano da te: l'erba che non si vede non pesa più sulla memoria."
+   ],
+   "media": []
+  },
+  {
+   "v": "0.99.81",
+   "data": "25/12/2026",
+   "stato": "ufficiale",
+   "titolo": "Natale in Valdarno",
+   "note": [
+    "Nuovo sfondo della lobby «Natale in Valdarno»: neve, abeti addobbati, lucine, stella cometa e ogni tanto Babbo Natale con la slitta davanti alla luna.",
+    "Lo sfondo di Natale costa 3 dindi e si compra ogni anno solo dal 20 dicembre al 5 gennaio: se lo prendi resta tuo per sempre.",
+    "Negozio: quando provi uno sfondo ora si vede il pulsante per comprarlo."
+   ],
+   "media": [
+    {
+     "tipo": "foto",
+     "src": "assets/novita/0.99.81/piazza.webp",
+     "testo": "La piazza di Natale con il grande abete"
+    },
+    {
+     "tipo": "foto",
+     "src": "assets/novita/0.99.81/babbo_natale.webp",
+     "testo": "Babbo Natale passa davanti alla luna"
+    }
+   ]
+  },
+  {
+   "v": "0.99.80",
+   "data": "25/12/2026",
+   "stato": "ufficiale",
+   "titolo": "Erba viva e vento",
+   "note": [
+    "Erba viva: raffiche di vento a caso passano sul prato come onde e fanno brillare i fili, poi torna la calma.",
+    "L'erba si piega sotto i piedi tuoi, dei bot e degli animali, e dietro di te si rialza piano.",
+    "Prato più fitto intorno a te, senza appesantire il gioco."
+   ],
+   "media": []
+  },
+  {
+   "v": "0.99.79",
+   "data": "14/12/2026",
+   "stato": "ufficiale",
+   "titolo": "Prati vivi",
+   "note": [
+    "Prati molto più vivi: ciuffi d'erba fitti con fili disegnati da noi, che ondeggiano col vento.",
+    "L'erba ora si vede davvero intorno a te (prima spariva quasi sempre a pochi metri).",
+    "Niente più erba sulla sabbia delle spiagge e sulla roccia dei pendii; nella tempesta anche i ciuffi bruciano."
+   ],
+   "media": []
+  },
+  {
+   "v": "0.99.78",
+   "data": "14/12/2026",
+   "stato": "ufficiale",
+   "titolo": "Alba, tramonto e nuvole",
+   "note": [
+    "Alba e tramonto più vivi: l'orizzonte diventa arancione e rosa quando il sole è basso.",
+    "Nuvole più grandi e più vicine, colorate dal sole all'alba e al tramonto.",
+    "Azzurro più profondo in alto e alone del sole più largo."
+   ],
+   "media": []
+  },
+  {
    "v": "0.99.77",
    "data": "13/12/2026",
-   "stato": "prova",
+   "stato": "ufficiale",
    "titolo": "Meteo, falò e colori veri",
    "note": [
     "Colori più veri: muri, tetti e strade non sono più scuri e arancioni. Piazza Ficino a Figline ha le tinte delle foto vere ed è d'asfalto come oggi; le facciate in ombra sono chiare come nella realtà.",
@@ -41,7 +112,7 @@
   {
    "v": "0.99.76",
    "data": "13/12/2026",
-   "stato": "prova",
+   "stato": "ufficiale",
    "titolo": "Online si rompe tutto",
    "note": [
     "Online ora si rompe davvero tutto: muri, case, alberi e oggetti delle isole si rompono a colpi e si vedono rotti da tutti i giocatori della partita.",
@@ -53,7 +124,7 @@
   {
    "v": "0.99.75",
    "data": "13/12/2026",
-   "stato": "prova",
+   "stato": "ufficiale",
    "titolo": "Mani tonde e relitto in fiamme",
    "note": [
     "Mani e guanti in prima persona più tondi e morbidi, con le punte delle dita arrotondate; l'avambraccio non è più fatto di scatole.",
@@ -65,7 +136,7 @@
   {
    "v": "0.99.74",
    "data": "13/12/2026",
-   "stato": "prova",
+   "stato": "ufficiale",
    "titolo": "Finestre accese di notte",
    "note": [
     "Più fluido sui computer meno potenti: i nemici lontani si disegnano in un colpo solo invece che a pezzi, e i palazzi lontani pure. A Figline circa un disegno su cinque in meno, il gioco sembra identico.",
@@ -83,7 +154,7 @@
   {
    "v": "0.99.73",
    "data": "12/12/2026",
-   "stato": "prova",
+   "stato": "ufficiale",
    "titolo": "Notte vera e torcia",
    "note": [
     "Notte vera: una partita su 4 comincia di sera e arriva alla notte piena, con la luna, le stelle e la via lattea. Si vede ancora tutto, ma più buio.",
@@ -95,7 +166,7 @@
   {
    "v": "0.99.72",
    "data": "12/12/2026",
-   "stato": "prova",
+   "stato": "ufficiale",
    "titolo": "Palazzi lontani leggeri",
    "note": [
     "Palazzi lontani semplificati: oltre una certa distanza (Minimo 150 m, Alto 300 m) sono blocchi con la stessa forma e gli stessi colori; vicino identici. Gioco più leggero sulle schede video integrate.",
@@ -107,7 +178,7 @@
   {
    "v": "0.99.71",
    "data": "11/12/2026",
-   "stato": "prova",
+   "stato": "ufficiale",
    "titolo": "Grafica Alta più leggera",
    "note": [
     "Grafica Alta più leggera sul PC: disegna a risoluzione piena (100%) invece del 125%.",
@@ -119,7 +190,7 @@
   {
    "v": "0.99.70",
    "data": "11/12/2026",
-   "stato": "prova",
+   "stato": "ufficiale",
    "titolo": "Fluido sugli schermi veloci",
    "note": [
     "Sugli schermi veloci (144 Hz) il gioco nel browser segue lo schermo: niente più fotogrammi saltati a 60, movimento più fluido.",
