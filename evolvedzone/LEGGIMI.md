@@ -1,9 +1,17 @@
-# Sito Evolved Zone (Claude B, 10/11/2026) · versione 31
+# Sito Evolved Zone (Claude B, 10/11/2026) · versione 32
 
 Cartella pronta da pubblicare così com'è in `/evolvedzone/` (nessun altro file del sito/gioco viene toccato).
 
 
 
+
+
+## v32 · 31/12 · annunci: Unreal Engine e cosa arriva (Michele 31/12 15:10)
+- Riquadro ANNUNCIO in cima (sotto i pulsanti): Evolved Zone passa a Unreal Engine (PC); la versione completa Godot è ferma alla 0.99.82 e a breve verrà tolta; EVOLVEDZONEZ arriva su CrazyGames. Foto `assets/annunci/unreal_piazza.webp` = immagine di lavorazione (scritto sotto la foto).
+- Pulsanti: la versione completa dice «0.99.82, non più aggiornata». Link e gioco NON tolti.
+- IN ARRIVO rifatto con 7 carte: Unreal Engine, EVOLVEDZONEZ su CrazyGames (consegna al portale il 29/01/2027), isola di Firenze, isola di Lucca, mappa in Cina, prima persona sul telefono, gameplay migliore (solo CrazyGames ha una data). Sezione spostata subito dopo il hero; ordine: IN ARRIVO, IL GIOCO, NOVITÀ, DOMANDE, CHI SIAMO.
+- DOMANDE: nuova «Cosa succede alla versione che gioco adesso?».
+- Sorgente: `index.src.html` aggiornato nel cloud; copia in `/mnt/project-files/sito_v32/` da rimettere sul PC (SORGENTE).
 
 ## v31 · 15/12 · sito per chi arriva dal QR (Michele 15/12: «1 va bene 2 togli 3 accetto 5 accetto 6 accetto 7 togli quel pezzo 8 accetto»)
 - Pulsanti giusti per il dispositivo: dal telefono il primo è «GIOCA SUL TELEFONO» (EVOLVEDZONEZ, /gioca-z/), poi «VERSIONE COMPLETA» e «PC»; dal PC resta «GIOCA ORA» (/gioca/), poi PC e TELEFONO.
